@@ -31,11 +31,14 @@ Found a bug or have an idea? Issues and pull requests are welcome on every repo.
 
 Made by the same hands, on itch.io (source not public):
 
-- 🧪 **[Mirela's Cauldron](https://heraklessi.itch.io/mirelas-cauldron)** — a cozy pixel-art potion shop with a mystery *(free in browser)*
+- 🧪 **[Mirela's Cauldron](https://heraklessi.itch.io/mirelas-cauldron)** — a cozy pixel-art potion shop with a mystery *(free · web & Android)*
 - 🌸 **[Petalfall](https://heraklessi.itch.io/petalfall)** — a turn-based samurai card game on a single line
-- 🏘️ **[Muitown](https://heraklessi.itch.io/muitown)** — a cozy low-poly city builder *(free demo)*
+- 🏘️ **[Muitown](https://heraklessi.itch.io/muitown)** — a cozy low-poly city builder *(free, Early Access)*
 - 🗼 **[Fogwardens](https://heraklessi.itch.io/fogwardens)** — a hex city builder where every edge is a door at night *(free demo)*
-- ❄️ **[Whitefall](https://heraklessi.itch.io/whitefall)** — a pixel-art story card game in a snowed-in mining town *(free in browser & Android, in development)*
+- ❄️ **[Whitefall](https://heraklessi.itch.io/whitefall)** — a pixel-art story card game in a snowed-in mining town *(free, in development)*
+- 🔔 **[Afterbell](https://heraklessi.itch.io/afterbell)** — a 90s-arcade story beat 'em up, solo or co-op *(free demo in browser)*
+- ⚙️ **[Fallward](https://heraklessi.itch.io/fallward)** — a 1-bit factory puzzle platformer where gravity is the key *(demo)*
+- 🪜 **[Loftlight](https://heraklessi.itch.io/grandpas-tower)** — turn grandpa's garage into a cozy tower that reaches the stars *(free · web & Android)*
 - 💬 **[Muita](https://heraklessi.itch.io/muita)** — an offline typesetting studio for webtoons & manga
 
 ---
