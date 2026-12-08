@@ -37,7 +37,7 @@ Made by the same hands, on itch.io (source not public):
 - 🗼 **[Fogwardens](https://heraklessi.itch.io/fogwardens)** — a hex city builder where every edge is a door at night *(free demo)*
 - ❄️ **[Whitefall](https://heraklessi.itch.io/whitefall)** — a pixel-art story card game in a snowed-in mining town *(free, in development)*
 - 🔔 **[Afterbell](https://heraklessi.itch.io/afterbell)** — a 90s-arcade story beat 'em up, solo or co-op *(free demo in browser)*
-- ⚙️ **[Fallward](https://heraklessi.itch.io/fallward)** — a 1-bit factory puzzle platformer where gravity is the key *(demo)*
+- ⚙️ **[Fallward](https://heraklessi.itch.io/fallward)** — a 1-bit factory puzzle platformer where gravity is the key *(free demo)*
 - 🪜 **[Loftlight](https://heraklessi.itch.io/grandpas-tower)** — turn grandpa's garage into a cozy tower that reaches the stars *(free · web & Android)*
 - 💬 **[Muita](https://heraklessi.itch.io/muita)** — an offline typesetting studio for webtoons & manga
 
